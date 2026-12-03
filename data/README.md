@@ -35,7 +35,7 @@ data/
 The third-party data keep the licences of their original providers and are redistributed here for academic reproducibility only.
 
 - **Eurostat:** reuse is authorised provided Eurostat is acknowledged as the source (Commission Decision 2011/833/EU; Eurostat copyright notice). Source: Eurostat, DS-045409.
-- **MAPA:** the MAPA website legal notice allows reuse of its content, with the source credited, under Ley 37/2007 on the reuse of public-sector information. Source: Ministerio de Agricultura, Pesca y Alimentación. TODO: confirm that the Anuario de Estadística and household panel pages carry no notice more restrictive than the general MAPA legal notice.
+- **MAPA:** the MAPA website legal notice allows reuse of its content, with the source credited, under Ley 37/2007 on the reuse of public-sector information. Source: Ministerio de Agricultura, Pesca y Alimentación.
 - **CSIC SPEIbase:** released under the Open Database License (ODbL 1.0), with individual contents under the Database Contents License. `SPEI_all_zones.csv` is an extract of SPEIbase and is therefore made available under the ODbL 1.0. Source: Beguería, S., Vicente-Serrano, S. M. et al., SPEIbase, CSIC.
 - **Author-compiled files** (`spain_seasonal_calendar.csv`, `DIM_FOOD_CATEGORY.csv`): MIT licence, like the code of this repository (see `LICENSE`).
 

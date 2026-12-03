@@ -51,6 +51,8 @@ No analysis logic, threshold, transform or model specification was changed.
 
 Outside the repository: `.venv/` (ignored by `.gitignore`) and a Jupyter kernelspec `scai` in the user's Jupyter data folder. Nothing was committed; the folder is not a git repository.
 
+Update, 2026-12-03: the repository was later published, raw data included, at https://github.com/JoanNavi/scai-seasonal-consumption (first commit `b4e317b`). A fresh clone of the published repository passed the same checks: input check PASS, both notebooks ran, and 11/11 dissertation numbers match.
+
 ## Expected vs obtained
 
 All values are recomputed from the CSVs in `outputs/` by `scripts/validate_outputs.py`.

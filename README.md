@@ -55,7 +55,7 @@ All raw inputs needed to reproduce the results are included in `data/`. They com
 
 ## Data licence and sources
 
-The third-party data keep the licences of their original providers and are redistributed here for academic reproducibility only: Eurostat data may be reused with acknowledgement of Eurostat as the source; MAPA data are reused under the MAPA legal notice (Ley 37/2007, source credited; TODO: confirm no more restrictive notice applies to the specific MAPA tables); the SPEIbase extract is made available under the Open Database License (ODbL 1.0), as SPEIbase requires. Details per file are in `data/README.md`. The code and the author-compiled files (`spain_seasonal_calendar.csv`, `DIM_FOOD_CATEGORY.csv`) are under the MIT licence (`LICENSE`).
+The third-party data keep the licences of their original providers and are redistributed here for academic reproducibility only: Eurostat data may be reused with acknowledgement of Eurostat as the source; MAPA data are reused under the MAPA legal notice (Ley 37/2007, source credited); the SPEIbase extract is made available under the Open Database License (ODbL 1.0), as SPEIbase requires. Details per file are in `data/README.md`. The code and the author-compiled files (`spain_seasonal_calendar.csv`, `DIM_FOOD_CATEGORY.csv`) are under the MIT licence (`LICENSE`).
 
 ## Citation
 
