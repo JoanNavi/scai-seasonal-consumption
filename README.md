@@ -1,6 +1,6 @@
 # SCAI: Seasonal Consumption Alignment Index (Spain)
 
-Code for the MSc Data Science dissertation *Seasonality and Consumer Demand in Open Food Markets* (Edinburgh Napier University). Two notebooks build the analysis tables and run the exploratory, clustering and panel-regression analysis.
+Code for the MSc Data Science dissertation *Seasonality and Consumer Demand in Open Food Markets: A Quantitative Analysis of Fresh Produce Consumption in Spain and its Main Drivers* (Edinburgh Napier University). Two notebooks build the analysis tables and run the exploratory, clustering and panel-regression analysis.
 
 ## Repository layout
 
@@ -59,4 +59,4 @@ The third-party data keep the licences of their original providers and are redis
 
 ## Citation
 
-Navarro Solanes, J. M. (2026). *Seasonality and Consumer Demand in Open Food Markets: A Comparative Analysis of Fresh Produce Consumption Across European Markets*. MSc dissertation, Edinburgh Napier University.
+Navarro Solanes, J. M. (2026). *Seasonality and Consumer Demand in Open Food Markets: A Quantitative Analysis of Fresh Produce Consumption in Spain and its Main Drivers*. MSc dissertation, Edinburgh Napier University.
